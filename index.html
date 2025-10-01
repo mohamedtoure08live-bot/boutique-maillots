@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vente & Location de Maillots</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MHD92I - Vente & Location de Maillots</h1>
+    <nav>
+      <a href="#">Accueil</a>
+      <a href="#">Vente</a>
+      <a href="#">Location</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="produits">
+    <div class="article">
+      <img src="https://www.maillots-foot-actu.fr/wp-content/uploads/2024/02/PSG-2025-maillot-de-foot-domicile.jpg" alt="Maillot PSG">
+      <h3>Maillot PSG</h3>
+      <p>Vente : 50€ | Location : 20€</p>
+      <button class="acheter" data-nom="Maillot PSG" data-prix="50">Acheter</button>
+      <button class="louer" data-nom="Maillot PSG" data-prix="20">Louer</button>
+    </div>
+
+    <div class="article">
+<img src="image/real.jpg" alt="Maillot Real Madrid">
+      <h3>Maillot Real Madrid</h3>
+      <p>Vente : 55€ | Location : 25€</p>
+      <button class="acheter" data-nom="Maillot Real Madrid" data-prix="55">Acheter</button>
+      <button class="louer" data-nom="Maillot Real Madrid" data-prix="25">Louer</button>
+    </div>
+
+    <div class="article">
+      <img src="image/barca.jpg" alt="Maillot FC Barcelone">
+      <h3>Maillot FC Barcelone</h3>
+      <p>Vente : 52€ | Location : 22€</p>
+      <button class="acheter" data-nom="Maillot FC Barcelone" data-prix="52">Acheter</button>
+      <button class="louer" data-nom="Maillot FC Barcelone" data-prix="22">Louer</button>
+    </div>
+    
+  </section>
+
+  <!-- Zone panier -->
+  <section id="panier"></section>
+
+  <!-- Script JS -->
+  <script src="script.js"></script>
+</body>
+</html>
